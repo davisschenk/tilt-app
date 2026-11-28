@@ -14,3 +14,6 @@ uploads/
 firmware-dist/*
 !firmware-dist/.gitkeep
 esp32-client/sdkconfig.partitions
+
+# nix-direnv cache
+.direnv/
